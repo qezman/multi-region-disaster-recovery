@@ -11,7 +11,7 @@ variable "project" {
 }
 
 variable "github_repo" {
-  description = "Repo allowed to deploy, as owner/name"
+  description = "Repo allowed to deploy, as owner@id/name@id"
   type        = string
   default     = "qezman@72203178/multi-region-disaster-recovery@1422128316"
 }
